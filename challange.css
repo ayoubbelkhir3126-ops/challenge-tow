@@ -1,0 +1,65 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  color: aliceblue;
+}
+body,
+html {
+  width: 100%;
+  background-color: rgb(17, 17, 17);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container {
+  background-color: rgb(44, 44, 44);
+  width: 250px;
+  height: 600xp;
+  padding: 20px;
+  transform: box-shadow 0.3 sec black;
+  border: none;
+  border-radius: 10px;
+  margin-top: 150px;
+  text-align: center;
+  transition: box-shadow 0.3s ease;
+
+}
+
+button {
+  background-color: rgb(83, 83, 82);
+  width: 250px;
+  height: 30px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  border: none;
+}
+.head-container {
+  margin-bottom: 10px 0px;
+}
+h5 {
+  color: greenyellow;
+}
+p{
+    margin: 10px;
+    font-size: small;
+}
+img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  transition: box-shadow 0.3s ease;
+}
+
+/* HOVER MODE --------------- */
+button:hover {
+  background-color: greenyellow;
+  color: rgb(48, 46, 46);
+  cursor: pointer;
+}
+img:hover {
+  box-shadow: 0 0 15px 5px rgba(255, 255, 255, 0.4);
+}
+.container:hover{
+    box-shadow: 0 0 15px 5px rgba(255, 255, 255, 0.4);
+
+}
